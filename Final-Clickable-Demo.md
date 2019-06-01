@@ -44,7 +44,7 @@ Provide mobile ticketing options to support mode shift from SOV as well as first
 1. Solution guides the user to the online or physical ticket purchase location.
 
 ### Assumptions
-1. Based on the previous claims, we will assume the following will be available for our solution:
+Based on the previous claims, we will assume the following will be available for our solution:
 1. Live traffic map from one of the following three options:
 1. VCC will provide a real-time traffic update map
 1. KCM will develop a live traffic map based on the VCC’s real-time information
