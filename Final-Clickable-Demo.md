@@ -45,14 +45,15 @@ Provide mobile ticketing options to support mode shift from SOV as well as first
 
 ### Assumptions
 Based on the previous claims, we will assume the following will be available for our solution:
-1. Live traffic map from one of the following three options:
-1. VCC will provide a real-time traffic update map
-1. KCM will develop a live traffic map based on the VCC’s real-time information
-1. Google Maps will update its map to keep track of real-time traffic congestion
-1. VCC will provide text-based or machine-readable live incident updates
-1. Time estimation of delays
-1. Bus reroute
-1. Lane and road closures
+
+1. Live traffic map from one of the following three options:  
+  1.1 VCC will provide a real-time traffic update map  
+  1.2 KCM will develop a live traffic map based on the VCC’s real-time information    
+  1.3 Google Maps will update its map to keep track of real-time traffic congestion    
+1. VCC will provide text-based or machine-readable live incident updates   
+2.1. Time estimation of delays  
+2.2. Bus reroute  
+2.3. Lane and road closures  
 1. SDOT and large-scale employers will provide free parking for affected areas
 1. SDOT will develop a relationship with the PayByPhone App to allow extended parking
 1. Incident notification will be spread through social media, local news (online and TV), radio, text alerts, and electronic road signs
