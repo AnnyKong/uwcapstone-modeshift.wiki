@@ -1,4 +1,4 @@
-Welcome to the uwcapstone-modeshift wiki!
+Welcome!
 <p float="left">
   <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/logo.png" width="300" />
 </p>
