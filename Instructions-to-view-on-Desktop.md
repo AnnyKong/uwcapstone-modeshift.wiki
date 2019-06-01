@@ -1,0 +1,12 @@
+- *Please use **mobile** for clickable demo, the Desktop version is only for demonstration of the Desktop design*.
+- If you want to **view the Mobile version on Desktop**, please follow instructions below:
+    - Make sure you are using **Chrome** browser
+    - **Right click** on page and select **"Inspect"**
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-1.png" alt="insruction-1" width="350"/>
+    - On **top right** of the page, click **"Toggle device toolbar"** to switch to the mobile version
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-2.png" alt="insruction-2" width="450"/>
+    - On **top left** of the page, click on the red the area below, you may select any phone type you want
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-3.png" alt="insruction-3" width="350"/>
+    - You are now ready to test the mobile version!
+p.s. To go back to the Desktop version, just click on the "Toggle device toolbar" again
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-2.png" alt="insruction-2" width="450"/>
