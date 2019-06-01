@@ -1,6 +1,6 @@
 Welcome to the uwcapstone-modeshift wiki!
 <p float="left">
-  <img src="./images/logo.png" width="300" />
+  <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/logo.png" width="300" />
 </p>
 
 # Seattle Area Incident Avoidance
@@ -40,33 +40,33 @@ partnerships, incentives, etc?
 [Demo Webpage](https://annykong.github.io/uwcapstone-modeshift/)(https://annykong.github.io/uwcapstone-modeshift/)  |
 [Demo GitHub Repo](https://github.com/AnnyKong/uwcapstone-modeshift)
 <p float="left">
-  <img src="./images/page-1.png" width="140" />
-  <img src="./images/page-2.png" width="140" /> 
-  <img src="./images/page-3.png" width="140" />
-  <img src="./images/page-4.png" width="140" />
-  <img src="./images/page-5.png" width="140" /> 
-  <img src="./images/page-6.png" width="140" />  
-<!--   <img src="./images/page-7.png" width="130" /> -->
+  <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/page-1.png" width="140" />
+  <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/page-2.png" width="140" /> 
+  <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/page-3.png" width="140" />
+  <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/page-4.png" width="140" />
+  <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/page-5.png" width="140" /> 
+  <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/page-6.png" width="140" />  
+<!--   <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/page-7.png" width="130" /> -->
 </p>
 
 ### Overview
 Our solution is an interactive, mobile-friendly website which will be hosted on one of the transit agency’s servers. If an incident happens, the server will be activated and the website link will appear active on the official website of King County Metro (KCM), Washington State Department of Transportation (WSDOT), and Seattle Department of Transportation (SDOT), Sound Transit, as well as any other relevant transit agencies. The link would also be sent to Alert Seattle customers as well as those who subscribe to KCM, Sound Transit and WSDOT text alerts directing them to the website. 
 #### System Design Overview
-<img src="./images/system-design.png" width="600" /> 
+<img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/system-design.png" width="600" /> 
 
 ### Instructions to view on Desktop
 - *Please use **mobile** for clickable demo, the Desktop version is only for demonstration of the Desktop design*.
 - If you want to **view the Mobile version on Desktop**, please follow instructions below:
     - Make sure you are using **Chrome** browser
     - **Right click** on page and select **"Inspect"**
-        - <img src="./images/instruction-1.png" alt="insruction-1" width="350"/>
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-1.png" alt="insruction-1" width="350"/>
     - On **top right** of the page, click **"Toggle device toolbar"** to switch to the mobile version
-        - <img src="./images/instruction-2.png" alt="insruction-2" width="450"/>
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-2.png" alt="insruction-2" width="450"/>
     - On **top left** of the page, click on the red the area below, you may select any phone type you want
-        - <img src="./images/instruction-3.png" alt="insruction-3" width="350"/>
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-3.png" alt="insruction-3" width="350"/>
     - You are now ready to test the mobile version!
 p.s. To go back to the Desktop version, just click on the "Toggle device toolbar" again
-        - <img src="./images/instruction-2.png" alt="insruction-2" width="450"/>
+        - <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/instruction-2.png" alt="insruction-2" width="450"/>
 
 
 ### Folder Structure
@@ -124,7 +124,7 @@ p.s. To go back to the Desktop version, just click on the "Toggle device toolbar
 - [Current version (Combined Design and functionalities)](https://annykong.github.io/uwcapstone-modeshift/)
 
 ## Our team
-<img src="./images/Team-members.png" alt="Team members" width="550"/>
+<img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/Team-members.png" alt="Team members" width="550"/>
 
 - **Pari Gabriel (HCDE): Project Manager**  
   Pari is an organized and detail-oriented student who will be taking lead of the capstone. He will be in charge of   coordinating internal team meetings, submitting reports, and keeping track of the team’s progress throughout the duration of the project.
