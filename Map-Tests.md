@@ -1,4 +1,4 @@
-## Map-Tests
+
 [Map Test](https://annykong.github.io/test-map/) |
 [Map Test Repo](https://github.com/AnnyKong/test-map)
 
