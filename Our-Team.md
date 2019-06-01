@@ -1,4 +1,4 @@
-## Our team
+
 <img src="https://github.com/AnnyKong/uwcapstone-modeshift/blob/master/images/Team-members.png" alt="Team members" width="550"/>
 
 - **Pari Gabriel (HCDE): Project Manager**  
